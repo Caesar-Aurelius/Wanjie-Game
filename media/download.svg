@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="84" viewBox="0 0 480 84">
+<defs><linearGradient id="jade" x2="0.95" y2="0.65"><stop stop-color="#132d39"/><stop offset=".5" stop-color="#115150"/><stop offset="1" stop-color="#102335"/></linearGradient></defs>
+<path fill="url(#jade)" stroke="#bb9559" stroke-width="2" d="M14 2H466L478 14V70L466 82H14L2 70V14Z"/>
+<path fill="none" stroke="#e6cc8b" stroke-width=".8" d="M17 7H463L473 17V67L463 77H17L7 67V17Z"/>
+<g fill="none" stroke="#ffdf9d"><path d="M29 42L55 16L81 42L55 68Z"/><path d="M55 29V48M47 40L55 48L63 40M45 52H65" stroke-width="2.6"/><path d="M397 42h48M416 42l7-7 7 7-7 7Z"/></g>
+<g text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif"><text x="239" y="39" font-size="23" font-weight="bold" fill="#fff1c6">下载 Windows 试玩版</text><text x="239" y="62" font-size="13" letter-spacing="2" fill="#a6e6d9">x64  ·  v1.0.517  ·  539 MiB</text></g></svg>
